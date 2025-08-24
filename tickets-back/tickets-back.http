@@ -1,0 +1,6 @@
+@tickets_back_HostAddress = http://localhost:5045
+
+GET {{tickets_back_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
